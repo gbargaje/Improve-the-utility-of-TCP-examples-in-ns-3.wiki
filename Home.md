@@ -11,3 +11,7 @@ Welcome to the Improve-the-utility-of-TCP-examples-in-ns-3 wiki!
 * Started Reading documentation of ns3, learning about tcp examples
 * Will learn how to execute tcp-variants-comparison.cc and how to capture the output of this file.
 * https://www.nsnam.org/doxygen/tcp-variants-comparison_8cc.html 
+
+### Week 3 (8 Oct - 15 Oct)
+* Utility started printing output
+* Did..
